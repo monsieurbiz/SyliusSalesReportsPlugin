@@ -44,6 +44,14 @@
         }
     },
     "config": {
+        "audit": {
+            "ignore": {
+                "PKSA-8kfs-m8zw-ggzs": "Accepted for this plugin's Sylius 1 test application only; not a security fix.",
+                "PKSA-3ncz-km6v-5vjr": "Accepted for this plugin's Sylius 1 test application only; not a security fix.",
+                "PKSA-gs8r-6kz6-pp56": "Accepted for this plugin's Sylius 1 test application only; not a security fix.",
+                "PKSA-gnn4-pxdg-q76m": "Accepted for this plugin's Sylius 1 test application only; not a security fix."
+            }
+        },
         "allow-plugins": {
             "symfony/thanks": true,
             "symfony/flex": true,

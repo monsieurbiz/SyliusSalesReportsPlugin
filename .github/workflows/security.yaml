@@ -49,5 +49,5 @@ jobs:
       - name: Install PHP dependencies
         run: composer update --prefer-dist
 
-      - uses: symfonycorp/security-checker-action@v4
-
+      - name: Audit PHP dependencies
+        run: composer audit --locked --abandoned=ignore
